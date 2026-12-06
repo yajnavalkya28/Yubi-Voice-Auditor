@@ -3,7 +3,7 @@
 - Candidate Name: Maddi Yajnavalkya N V S S
 - Institution & Roll Identifier: VIT-AP University | 23BCE7243
 - GitHub Repository Link: https://github.com/yajnavalkya28/Yubi-Voice-Auditor
-- Target Commit Hash: [PASTE OUTPUT OF git rev-parse HEAD]
+- Target Commit Hash: 0176d38fe7859e80a9e948ee178e20c74e9ece1b
 
 ## 1. Problem Definition
 Audit about 100,000 autonomous voice calls a day for policy and safety breaches, with evidence for every flag. I assume a collections-style agent with transcripts and tool-call logs supplied upstream. Speech recognition and live blocking are out of scope.
